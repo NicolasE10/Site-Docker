@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia do Café Especial | Torra e Extração</title>
+  <meta
+    name="description"
+    content="Site estático sobre cafés especiais e métodos de extração com recomendador interativo, catálogo por preparo e diário de degustação."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/coffee.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M3 14c.83 .642 2.077 1.017 3.5 1c1.423 .017 2.67 -.358 3.5 -1c.83 -.642 2.077 -1.017 3.5 -1c1.423 -.017 2.67 .358 3.5 1" />
+            <path d="M8 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2" />
+            <path d="M12 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2" />
+            <path d="M3 10h14v5a6 6 0 0 1 -6 6h-2a6 6 0 0 1 -6 -6v-5z" />
+            <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5h-1.5" />
+          </svg>
+        </span>
+        <span>Guia do Café</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#metodos">Métodos</a></li>
+          <li><a href="#extracao">Extração</a></li>
+          <li><a href="#recomendador">Recomendador</a></li>
+          <li><a href="#diario">Diário</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Alternar tema"
+          title="Alternar tema"
+        >
+          <svg class="icon theme-icon-light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+          </svg>
+          <svg class="icon theme-icon-dark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+            <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
+          </svg>
+        </button>
+
+        <a class="btn btn-primary nav-cta" href="#diario">Registrar xícara</a>
+
+        <button
+          id="mobile-menu-btn"
+          class="icon-btn mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Abrir menu"
+        >
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M4 6l16 0" />
+            <path d="M4 12l16 0" />
+            <path d="M4 18l16 0" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <a href="#metodos">Métodos de preparo</a>
+    <a href="#extracao">Ciência da extração</a>
+    <a href="#recomendador">Recomendador</a>
+    <a href="#diario">Registrar xícara</a>
+  </div>
+
+  <main id="conteudo-principal">
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Torra, Moagem e Preparo</span>
+          <h1 class="hero-title">Como extrair o melhor de cada grão na xícara.</h1>
+          <p class="hero-lead">
+            Explore os principais métodos de preparo, compare perfis de torra e encontre a proporção ideal para o seu café diário.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#metodos">
+              <span>Explorar métodos</span>
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M17 7l-10 10" />
+                <path d="M8 7l9 0l0 9" />
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#recomendador">Escolher receita</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="assets/images/hero-cafe.jpg"
+            alt="Chaleira bico de ganso despejando água quente sobre café moído em coador cerâmico V60 com grãos torrados ao lado"
+            width="1200"
+            height="896"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Catálogo de Métodos -->
+    <section id="metodos" class="section section-subtle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Técnicas de Preparo</span>
+          <h2 class="section-title">Principais métodos por extração</h2>
+          <p class="section-desc">
+            Filtre pela forma de preparo para comparar temperatura, moagem e perfil sensorial na bebida final.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar métodos por tipo de extração">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Todos</button>
+          <button class="filter-btn" type="button" data-filter="filtrado" aria-pressed="false">Filtrados</button>
+          <button class="filter-btn" type="button" data-filter="pressao" aria-pressed="false">Pressão</button>
+          <button class="filter-btn" type="button" data-filter="imersao" aria-pressed="false">Imersão</button>
+          <button class="filter-btn" type="button" data-filter="frio" aria-pressed="false">Frios</button>
+        </div>
+
+        <div id="methods-grid" class="methods-grid">
+          <article class="method-card method-card--featured reveal" data-method-group="pressao">
+            <div class="method-media">
+              <img
+                src="assets/images/metodo-espresso.jpg"
+                alt="Extração de espresso com crema dourada saindo de porta-filtro sem fundo para uma xícara branca"
+                width="1376"
+                height="768"
+              />
+            </div>
+
+            <div class="method-body">
+              <div class="method-top">
+                <span class="method-category">Extração sob pressão</span>
+                <span class="method-metric">9 bar · 25 a 30 s</span>
+              </div>
+              <h3>Espresso</h3>
+              <p>
+                Bebida concentrada e intensa extraída com água quente a alta pressão atravessando café finamente moído e compactado.
+              </p>
+
+              <div class="specs-row">
+                <span class="spec-pill">Crema espessa</span>
+                <span class="spec-pill">Moagem fina</span>
+                <span class="spec-pill">Proporção 1:2</span>
+              </div>
+
+              <div class="method-footer">
+                <button class="btn btn-primary" type="button" data-open-method="espresso">
+                  <span>Ver ficha técnica</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="method-card method-card--wide reveal" data-method-group="filtrado">
+            <div class="method-media">
+              <img
+                src="assets/images/metodo-v60.jpg"
+                alt="Coador cerâmico V60 sobre jarra de vidro com café filtrado translúcido em mesa de madeira"
+                width="1376"
+                height="768"
+              />
+            </div>
+
+            <div class="method-body">
+              <div class="method-top">
+                <span class="method-category">Filtragem por gravidade</span>
+                <span class="method-metric">92 °C · 2m30 a 3m</span>
+              </div>
+              <h3>V60 (Coado)</h3>
+              <p>
+                Cone com ranhuras espirais que acelera a passagem da água, realçando notas florais, acidez limpa e doçura.
+              </p>
+              <div class="specs-row">
+                <span class="spec-pill">Moagem média</span>
+                <span class="spec-pill">Alta clareza</span>
+              </div>
+              <div class="method-footer">
+                <button class="btn btn-secondary" type="button" data-open-method="v60">
+                  <span>Ver ficha técnica</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="method-card method-card--compact reveal" data-method-group="imersao">
+            <div class="method-media">
+              <img
+                src="assets/images/metodo-prensa.jpg"
+                alt="Prensa francesa de vidro e aço escovado ao lado de caneca de cerâmica e grãos torrados"
+                width="1376"
+                height="768"
+              />
+            </div>
+
+            <div class="method-body">
+              <div class="method-top">
+                <span class="method-category">Imersão total</span>
+                <span class="method-metric">94 °C · 4 min</span>
+              </div>
+              <h3>Prensa Francesa</h3>
+              <p>
+                Infusão direta sem filtro de papel que preserva os óleos naturais do grão, entregando corpo aveludado.
+              </p>
+              <div class="specs-row">
+                <span class="spec-pill">Moagem grossa</span>
+                <span class="spec-pill">Corpo alto</span>
+              </div>
+              <div class="method-footer">
+                <button class="btn btn-secondary" type="button" data-open-method="prensa">
+                  <span>Ver ficha técnica</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="method-card method-card--wide reveal" data-method-group="frio imersao">
+            <div class="method-media">
+              <img
+                src="assets/images/metodo-coldbrew.jpg"
+                alt="Copo alto com gelo transparente e cold brew âmbar escuro sob luz natural em bancada de madeira"
+                width="1376"
+                height="768"
+              />
+            </div>
+
+            <div class="method-body">
+              <div class="method-top">
+                <span class="method-category">Extração a frio</span>
+                <span class="method-metric">12 h a 16 h</span>
+              </div>
+              <h3>Cold Brew</h3>
+              <p>
+                Infusão lenta em água fria que reduz o amargor e a acidez, destacando notas doces de chocolate e caramelo.
+              </p>
+              <div class="specs-row">
+                <span class="spec-pill">Baixa acidez</span>
+                <span class="spec-pill">Moagem bem grossa</span>
+              </div>
+              <div class="method-footer">
+                <button class="btn btn-secondary" type="button" data-open-method="coldbrew">
+                  <span>Ver ficha técnica</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="method-card method-card--compact method-card--guide reveal" data-method-group="filtrado pressao imersao frio">
+            <div class="method-body">
+              <span class="method-category">Guia rápido</span>
+              <h3>Não sabe qual método usar com o pó que tem em casa?</h3>
+              <p>
+                A granulometria da moagem e o tempo disponível definem o resultado na xícara. Use o recomendador abaixo para encontrar a combinação certa entre AeroPress, Chemex, Moka e outros preparos.
+              </p>
+              <div class="method-footer">
+                <a class="btn btn-primary" href="#recomendador">Escolher receita</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Como a extração funciona (Asymmetric Bento Grid) -->
+    <section id="extracao" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Como o café se transforma do grão à xícara</h2>
+          <p class="section-desc">
+            Apenas cerca de 20% da massa do grão torrado deve ser dissolvida pela água para atingir equilíbrio entre doçura, acidez e amargor.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-span-7 reveal">
+            <div>
+              <h3>Solubilidade, moagem e temperatura da água</h3>
+              <p>
+                Quanto mais fina a moagem, maior a área de contato com a água e mais rápida é a extração. Água filtrada com minerais equilibrados evita gostos metálicos, enquanto o controle térmico impede que a bebida fique aguada ou adstringente.
+              </p>
+            </div>
+            <div class="specs-row">
+              <span class="spec-pill">Moagem uniforme</span>
+              <span class="spec-pill">Água filtrada</span>
+              <span class="spec-pill">Pré-infusão</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--tint bento-span-5 reveal">
+            <div>
+              <h3>Torra clara ou média-escura</h3>
+              <p>Alterne para comparar o impacto da torra no aroma e no corpo.</p>
+            </div>
+
+            <div class="roast-switch" role="group" aria-label="Alternar perfil de torra">
+              <button class="roast-btn" type="button" data-roast="light" aria-pressed="true">Torra clara</button>
+              <button class="roast-btn" type="button" data-roast="dark" aria-pressed="false">Torra média-escura</button>
+            </div>
+
+            <div class="roast-box" aria-live="polite">
+              <strong id="roast-title">Torra clara (acidez brilhante e notas florais)</strong>
+              <span id="roast-text">Preserva as características de origem do grão, destacando frutas cítricas, chá e doçura delicada em métodos filtrados.</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--pattern bento-span-5 reveal">
+            <div>
+              <h3>Três sinais ao provar</h3>
+              <p>Indicadores rápidos para ajustar sua próxima receita sem balança complexa.</p>
+            </div>
+
+            <ul class="check-points">
+              <li>
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M5 12l5 5l10 -10" />
+                </svg>
+                <span>Gosto azedo e ralo indica subextração: tente moer mais fino</span>
+              </li>
+              <li>
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M5 12l5 5l10 -10" />
+                </svg>
+                <span>Amargor seco no fundo da boca mostra superextração</span>
+              </li>
+              <li>
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M5 12l5 5l10 -10" />
+                </svg>
+                <span>Doçura prolongada após engolir confirma equilíbrio ideal</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="bento-card bento-card--dark bento-span-7 reveal">
+            <div>
+              <h3>As quatro fases da extração</h3>
+              <p>Durante o contato com a água quente, os compostos do café se dissolvem em uma sequência previsível.</p>
+            </div>
+
+            <div class="stages-grid">
+              <div class="stage-tile">
+                <strong>1. Pré-infusão (Bloom)</strong>
+                <span>Liberação de gás carbônico e umedecimento uniforme do pó.</span>
+              </div>
+              <div class="stage-tile">
+                <strong>2. Ácidos e frutados</strong>
+                <span>Compostos leves trazem brilho, frescor e notas cítricas.</span>
+              </div>
+              <div class="stage-tile">
+                <strong>3. Açúcares e equilíbrio</strong>
+                <span>Caramelos e açúcares arredondam o corpo e dão doçura.</span>
+              </div>
+              <div class="stage-tile">
+                <strong>4. Compostos amargos</strong>
+                <span>Extraídos por último; em excesso deixam a xícara pesada.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Recomendador Rápido -->
+    <section id="recomendador" class="section section-subtle">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Recomendador rápido de preparo</h2>
+          <p class="section-desc">
+            Combine corpo desejado, granulometria da moagem e tempo disponível para escolher o método ideal.
+          </p>
+        </div>
+
+        <div class="finder-wrapper">
+          <div class="finder-card reveal">
+            <div class="finder-controls">
+              <div class="field">
+                <label for="finder-body">Corpo e sensação na boca</label>
+                <select id="finder-body">
+                  <option value="leve">Leve, limpo e aromático</option>
+                  <option value="equilibrado">Equilibrado e versátil</option>
+                  <option value="encorpado">Encorpado e intenso</option>
+                  <option value="refrescante">Suave, doce e gelado</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="finder-grind">Moagem disponível</label>
+                <select id="finder-grind">
+                  <option value="media">Média (textura de sal fino)</option>
+                  <option value="fina">Fina (textura de açúcar refinado)</option>
+                  <option value="grossa">Grossa (textura de sal grosso)</option>
+                  <option value="muito-grossa">Bem grossa (granulada)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="finder-time">Tempo ou equipamento</label>
+                <select id="finder-time">
+                  <option value="coador">Coador de papel em 2 a 4 min</option>
+                  <option value="rapido">Extração rápida sob pressão (menos de 1 min)</option>
+                  <option value="imersao">Infusão sem filtro de papel</option>
+                  <option value="gelado">Extração longa na geladeira (12h+)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="finder-result-card reveal" aria-live="polite">
+            <div>
+              <span class="finder-label">Método recomendado</span>
+              <h3 id="finder-name" class="finder-name">V60 (Coado)</h3>
+              <p id="finder-desc" class="finder-desc">
+                Fluxo rápido em cone espiralado que realça acidez cítrica, aromas florais e clareza na xícara.
+              </p>
+            </div>
+
+            <dl class="finder-metrics">
+              <div class="finder-metric">
+                <dt>Proporção e temperatura</dt>
+                <dd id="finder-out-ratio">1:15 · 92 °C</dd>
+              </div>
+              <div class="finder-metric">
+                <dt>Perfil sensorial</dt>
+                <dd id="finder-out-profile">Limpo, aromático e brilhante</dd>
+              </div>
+            </dl>
+
+            <div>
+              <button id="finder-use-btn" class="btn btn-primary" type="button">
+                <span>Levar para o diário de degustação</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Diário de Degustação & Container Info -->
+    <section id="diario" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Diário de degustação</h2>
+          <p class="section-desc">
+            Registre suas extrações e ajustes de receita. As anotações permanecem disponíveis durante a sessão atual no navegador.
+          </p>
+        </div>
+
+        <div class="journal-grid">
+          <div class="journal-card reveal">
+            <h3>Registrar xícara</h3>
+            <form id="journal-form" class="form-stack" novalidate>
+              <div class="field">
+                <label for="journal-origin">Grão, fazenda ou torrefação</label>
+                <input
+                  id="journal-origin"
+                  name="origin"
+                  type="text"
+                  placeholder="Ex.: Bourbon Amarelo — Sul de Minas"
+                  aria-describedby="origin-hint origin-error"
+                  required
+                />
+                <p id="origin-hint" class="field-hint">Informe pelo menos 2 caracteres.</p>
+                <p id="origin-error" class="field-error" hidden>Digite uma origem ou grão com no mínimo 2 caracteres.</p>
+              </div>
+
+              <div class="field">
+                <label for="journal-method">Método de preparo</label>
+                <select id="journal-method" name="method">
+                  <option value="V60 (Coado)">V60 (Coado)</option>
+                  <option value="Espresso">Espresso</option>
+                  <option value="Prensa Francesa">Prensa Francesa</option>
+                  <option value="Cold Brew">Cold Brew</option>
+                  <option value="AeroPress">AeroPress</option>
+                  <option value="Moka (Cafeteira Italiana)">Moka (Cafeteira Italiana)</option>
+                  <option value="Chemex">Chemex</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="journal-notes">Notas sensoriais e receita</label>
+                <textarea
+                  id="journal-notes"
+                  name="notes"
+                  rows="3"
+                  placeholder="Ex.: 15g para 225ml de água a 92 °C, doçura de caramelo e acidez cítrica suave..."
+                  aria-describedby="notes-hint notes-error"
+                  required
+                ></textarea>
+                <p id="notes-hint" class="field-hint">Processamento local em JavaScript, sem envio de dados externos.</p>
+                <p id="notes-error" class="field-error" hidden>Escreva uma descrição com pelo menos 8 caracteres.</p>
+              </div>
+
+              <div>
+                <button class="btn btn-primary" type="submit">
+                  <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <path d="M5 12l5 5l10 -10" />
+                  </svg>
+                  <span>Salvar no diário</span>
+                </button>
+              </div>
+
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+
+            <div id="saved-entries" class="saved-entries" aria-live="polite"></div>
+          </div>
+
+          <aside class="info-card reveal" aria-label="Referência rápida e ambiente Docker">
+            <h3>Ambiente do trabalho P2</h3>
+            <dl class="info-list">
+              <div class="info-item">
+                <dt>Referência técnica</dt>
+                <dd>Métodos de Extração e Torra Especial</dd>
+              </div>
+              <div class="info-item">
+                <dt>Endereço ativo no navegador</dt>
+                <dd id="runtime-origin">http://localhost:8080</dd>
+              </div>
+              <div class="info-item">
+                <dt>Servidor em container</dt>
+                <dd>Nginx Alpine (nginx:1.27-alpine) na porta 8080:80</dd>
+              </div>
+              <div class="info-item">
+                <dt>Conteúdo servido</dt>
+                <dd>HTML5, CSS3, JavaScript, fontes WOFF2 e fotos locais</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Guia do Café Especial. Projeto P2 em Docker e Nginx.</p>
+      <p>Aplicação web estática servida localmente via container.</p>
+    </div>
+  </footer>
+
+  <!-- Method Details Modal -->
+  <div
+    id="detail-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="modal-title">Ficha técnica</h3>
+        <button id="modal-close-btn" class="icon-btn" type="button" aria-label="Fechar janela">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M18 6l-12 12" />
+            <path d="M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <p id="modal-meta" class="modal-meta"></p>
+        <p id="modal-summary"></p>
+        <ul id="modal-facts" class="modal-notes"></ul>
+
+        <div class="modal-actions">
+          <button id="modal-log-btn" class="btn btn-primary" type="button">
+            <span>Registrar este método no diário</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
